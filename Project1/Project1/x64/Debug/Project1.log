@@ -1,0 +1,5 @@
+﻿  display.cpp
+  FileName.cpp
+  Создание кода...
+C:\ПИ\С++\MB\Project1\Project1\FileName.cpp(242,1): warning C4715: shoot: значение возвращается не при всех путях выполнения
+  Project1.vcxproj -> C:\ПИ\С++\MB\Project1\x64\Debug\Project1.exe
